@@ -10162,7 +10162,7 @@
           "server"
         ],
         "summary": "Register existing service",
-        "description": "Register in the panel a service that ALREADY runs on a Ready server (the \"Register existing service\" wizard): it reads /opt/services/<code>/docker-compose.yml and creates the instance as running, without touching the server. template (application name, code or \"#id\"), code (the folder name), environment (default production), name, is_system_service, and optionally domain + subdomain + ssl_enabled. This creates a PROPOSAL that a person must confirm.",
+        "description": "Register in the panel a service that ALREADY runs on a Ready server (the \"Register existing service\" wizard): it reads <code>/docker-compose.yml in the server's services folder (/opt/steer/services on new servers, /opt/services on older ones) and creates the instance as running, without touching the server. template (application name, code or \"#id\"), code (the folder name), environment (default production), name, is_system_service, and optionally domain + subdomain + ssl_enabled. This creates a PROPOSAL that a person must confirm.",
         "x-annotations": {
           "readOnlyHint": false,
           "destructiveHint": true,
@@ -10186,7 +10186,7 @@
                   },
                   "code": {
                     "type": "string",
-                    "description": "Code (folder in /opt/services)."
+                    "description": "Code (the instance folder on the server)."
                   },
                   "name": {
                     "type": "string",
